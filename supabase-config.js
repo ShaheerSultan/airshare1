@@ -1,0 +1,4 @@
+const SUPABASE_URL = 'https://lwruskmwhflbhtnraswc.supabase.co';
+const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imx3cnVza213aGZsYmh0bnJhc3djIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzM3NTA1NjYsImV4cCI6MjA4OTMyNjU2Nn0.lX7CIRoAUOYIJfLt9UFaSn_HcffbuWezXaWPW7AkZnY';
+
+const sbClient = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
